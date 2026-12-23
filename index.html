@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Basic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu -->
+  <nav>
+    <strong>Budget Basic</strong>
+    <div>
+      <a href="#calc">Calculator</a>
+      <a href="#rule">50/30/20 Rule</a>
+      <a href="#tips">Tips</a>
+      <a href="#about">About Me</a>
+    </div>
+  </nav>
+
+  <!-- Top banner -->
+  <header>
+    <h1>Budget Basic</h1>
+    <p>A simple way to manage your money every month.</p>
+    <a class="button" href="#calc">Start budgeting</a>
+  </header>
+
+  <section id="calc">
+    <h2>Budget calculator</h2>
+    <label for="income">Monthly income (Rs)</label>
+    <input type="number" id="income" min="0">
+    <label for="expense">Monthly expenses (Rs)</label>
+    <input type="number" id="expense" min="0">
+    <button class="button" onclick="calculate()">Calculate</button>
+    <button class="button" onclick="resetForm()">Reset</button>
+    <p id="result" aria-live="polite"></p>
+  </section>
+
+  <section id="rule">
+    <h2>The 50/30/20 rule</h2>
+    <p>Example: monthly income of Rs 50,000</p>
+    <table>
+      <tr><th>Part</th><th>Use</th><th>Amount</th></tr>
+      <tr><td>50%</td><td>Needs: rent, food, bills</td><td>Rs 25,000</td></tr>
+      <tr><td>30%</td><td>Wants: outings, shopping</td><td>Rs 15,000</td></tr>
+      <tr><td>20%</td><td>Savings</td><td>Rs 10,000</td></tr>
+    </table>
+  </section>
+
+  <section id="tips">
+    <h2>Money saving tips</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Write it down</h3>
+        <p>Note every expense, even small ones.</p>
+      </div>
+      <div class="card">
+        <h3>Save first</h3>
+        <p>Put savings aside as soon as you get paid.</p>
+      </div>
+      <div class="card">
+        <h3>Plan shopping</h3>
+        <p>Make a list and stick to it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>Name:Mustafa Khan</p>
+    <p>Skills: HTML, CSS</p>
+    <p>Contact:mustafakhanfeb18@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>Budget Basic | Made by Mustafa Khan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
